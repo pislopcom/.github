@@ -6,13 +6,13 @@
 
 Small apps for the Mac. You build them yourself, so you can read every line first. No accounts, no tracking and no price.
 
-| | App | What it does | |
-|:-:|---|---|---|
-| <img src="img/crowsnest.png" width="48" alt=""> | **Crowsnest** | Network, storage, battery, ports, memory and coding agents in one window | Coming&nbsp;soon |
-| <img src="img/moorenest.png" width="48" alt=""> | **Moorenest** | Remembers your DNS records and tells you when somebody changes them | Coming&nbsp;soon |
-| <img src="img/earshot.png" width="48" alt=""> | **Earshot** | Music to the speakers, the call to your headphones | Coming&nbsp;soon |
-| <img src="img/bigbrother.png" width="48" alt=""> | **Big&nbsp;Brother** | Shows which apps use your camera, and blocks it with one switch | Coming&nbsp;soon |
-| <img src="img/launcher.png" width="48" alt=""> | **Launcher** | Finds apps, windows, files and tabs from one search, and puts windows in their place | Coming&nbsp;soon |
+| | App | What it does |
+|:-:|---|---|
+| <img src="img/crowsnest.png" width="48" alt=""> | **[Crowsnest](https://github.com/pislopcom/crowsnest)** | Network, storage, battery, ports, memory and coding agents in one window |
+| <img src="img/moorenest.png" width="48" alt=""> | **[Moorenest](https://github.com/pislopcom/moorenest)** | Remembers your DNS records and tells you when somebody changes them |
+| <img src="img/earshot.png" width="48" alt=""> | **[Earshot](https://github.com/pislopcom/earshot)** | Music to the speakers, the call to your headphones |
+| <img src="img/bigbrother.png" width="48" alt=""> | **[Big&nbsp;Brother](https://github.com/pislopcom/bigbrother)** | Shows which apps use your camera, and blocks it with one switch |
+| <img src="img/launcher.png" width="48" alt=""> | **[Launcher](https://github.com/pislopcom/launcher)** | Finds apps, windows, files and tabs from one search, and puts windows in their place |
 
 ## Good to know
 
